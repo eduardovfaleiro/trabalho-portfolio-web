@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header h1 {
+    font-size: 1.5rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+    padding: 30px 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+aside {
+    width: 220px;
+    flex-shrink: 0;
+    background-color: white;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    height: fit-content;
+}
+
+aside img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+aside h2 {
+    font-size: 1rem;
+    margin-bottom: 12px;
+}
+
+aside p {
+    font-size: 0.85rem;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+aside a {
+    color: #1a1a2e;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+section {
+    background-color: white;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+section h2 {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+    border-bottom: 2px solid #1a1a2e;
+    padding-bottom: 6px;
+}
+
+section ul {
+    padding-left: 20px;
+}
+
+section ul li {
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+.experiencia-item {
+    margin-bottom: 24px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid #eee;
+}
+
+.experiencia-item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.experiencia-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.experiencia-header h3 {
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.badge {
+    font-size: 0.7rem;
+    background-color: #e8eaf6;
+    color: #1a1a2e;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-weight: normal;
+}
+
+.periodo {
+    font-size: 0.8rem;
+    color: #777;
+    white-space: nowrap;
+}
+
+.cargo {
+    font-size: 0.85rem;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.experiencia-item ul {
+    padding-left: 18px;
+}
+
+.experiencia-item ul li {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #444;
+}
+
+.formacao-lista {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.formacao-lista li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.periodo-inline {
+    font-size: 0.8rem;
+    color: #777;
+    margin-left: 8px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.skill-grupo h3 {
+    font-size: 0.9rem;
+    color: #1a1a2e;
+    margin-bottom: 8px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 4px;
+}
+
+.skill-grupo ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skill-grupo ul li {
+    font-size: 0.85rem;
+    padding: 2px 0;
+    color: #444;
+}
+
+footer {
+    background-color: #1a1a2e;
+    color: white;
+    text-align: center;
+    padding: 20px 40px;
+    margin-top: 30px;
+}
+
+footer address {
+    font-style: normal;
+    font-size: 0.9rem;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+footer a {
+    color: #aad4f5;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 16px 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .container {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    aside {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 16px;
+        text-align: left;
+    }
+
+    aside img {
+        width: 80px;
+        height: 80px;
+        margin-bottom: 0;
+    }
+
+    aside h2 {
+        margin-bottom: 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.2rem;
+    }
+
+    nav ul {
+        gap: 8px;
+    }
+
+    nav ul li a {
+        font-size: 0.85rem;
+    }
+
+    aside {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    aside p {
+        text-align: center;
+    }
+
+    section {
+        padding: 16px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .experiencia-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    footer address {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

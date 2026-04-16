@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dicionário de Elementos HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .dict-container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 40px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            background-color: #1a1a2e;
+            color: white;
+        }
+        td:first-child {
+            font-family: monospace;
+            font-size: 1rem;
+            color: #c0392b;
+            white-space: nowrap;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dicionário HTML</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">← Voltar para a página principal</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="dict-container">
+        <h2 style="margin: 24px 0 16px;">Elementos HTML utilizados</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tag</th>
+                    <th>Descrição</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>&lt;!DOCTYPE html&gt;</td><td>Declara o tipo do documento como HTML5.</td></tr>
+                <tr><td>&lt;html&gt;</td><td>Elemento raiz que envolve todo o conteúdo da página.</td></tr>
+                <tr><td>&lt;head&gt;</td><td>Contém metadados da página, não visíveis ao usuário.</td></tr>
+                <tr><td>&lt;meta&gt;</td><td>Define metadados como codificação de caracteres e viewport.</td></tr>
+                <tr><td>&lt;title&gt;</td><td>Define o título exibido na aba do navegador.</td></tr>
+                <tr><td>&lt;link&gt;</td><td>Vincula recursos externos, como arquivos CSS ou ícone da aba.</td></tr>
+                <tr><td>&lt;body&gt;</td><td>Contém todo o conteúdo visível da página.</td></tr>
+                <tr><td>&lt;header&gt;</td><td>Cabeçalho semântico da página ou seção.</td></tr>
+                <tr><td>&lt;nav&gt;</td><td>Agrupa links de navegação.</td></tr>
+                <tr><td>&lt;ul&gt;</td><td>Lista não ordenada (com marcadores).</td></tr>
+                <tr><td>&lt;li&gt;</td><td>Item de uma lista.</td></tr>
+                <tr><td>&lt;a&gt;</td><td>Define um hyperlink para outra página ou âncora.</td></tr>
+                <tr><td>&lt;div&gt;</td><td>Contêiner genérico de bloco usado para layout.</td></tr>
+                <tr><td>&lt;aside&gt;</td><td>Conteúdo lateral relacionado ao conteúdo principal.</td></tr>
+                <tr><td>&lt;img&gt;</td><td>Incorpora uma imagem na página.</td></tr>
+                <tr><td>&lt;main&gt;</td><td>Conteúdo principal e único da página.</td></tr>
+                <tr><td>&lt;section&gt;</td><td>Seção temática do conteúdo.</td></tr>
+                <tr><td>&lt;h1&gt; … &lt;h2&gt;</td><td>Títulos hierárquicos (h1 = mais importante).</td></tr>
+                <tr><td>&lt;p&gt;</td><td>Parágrafo de texto.</td></tr>
+                <tr><td>&lt;strong&gt;</td><td>Texto com ênfase forte (negrito semântico).</td></tr>
+                <tr><td>&lt;footer&gt;</td><td>Rodapé semântico da página.</td></tr>
+                <tr><td>&lt;address&gt;</td><td>Informações de contato do autor ou dono da página.</td></tr>
+                <tr><td>&lt;table&gt;</td><td>Define uma tabela.</td></tr>
+                <tr><td>&lt;thead&gt;</td><td>Agrupa as linhas do cabeçalho da tabela.</td></tr>
+                <tr><td>&lt;tbody&gt;</td><td>Agrupa as linhas do corpo da tabela.</td></tr>
+                <tr><td>&lt;tr&gt;</td><td>Linha de uma tabela.</td></tr>
+                <tr><td>&lt;th&gt;</td><td>Célula de cabeçalho de tabela.</td></tr>
+                <tr><td>&lt;td&gt;</td><td>Célula de dados de tabela.</td></tr>
+                <tr><td>&lt;article&gt;</td><td>Conteúdo independente e autocontido, como um item de experiência ou projeto.</td></tr>
+                <tr><td>&lt;span&gt;</td><td>Contêiner genérico inline usado para estilizar trechos de texto.</td></tr>
+                <tr><td>&lt;h3&gt;</td><td>Título de terceiro nível na hierarquia de cabeçalhos.</td></tr>
+                <tr><td>&lt;style&gt;</td><td>Define estilos CSS inline no documento.</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <address>
+            <p><a href="index.html">Voltar à página principal</a></p>
+        </address>
+    </footer>
+
+</body>
+</html>
